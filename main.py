@@ -38,7 +38,7 @@ def main():
     sample, centroids = sys.argv[1], sys.argv[2]
     fs, y = wavfile.read(sample)  #reading_sample_wav
     centroids = np.loadtxt(centroids) #reading_centroids
-    output_file = open(f"output.txt","w")
+    output_file = open("outputs/output.txt","w")
     iterations = 0
     converge = False 
     old_centroids = np.zeros(centroids.shape)  #store old centers
