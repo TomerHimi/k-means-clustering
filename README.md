@@ -2,7 +2,7 @@
 
 ## Overview
 
-An implementation of the K-Means clustering algorithm from scratch using Python and NumPy, applied to audio data stored in WAV files. The project explores iterative cluster assignment and centroid updates until convergence.
+An implementation of the K-Means clustering algorithm from scratch using NumPy and SciPy for loading audio data from WAV files. The project explores iterative cluster assignment and centroid updates until convergence.
 
 ## Methodology
 
