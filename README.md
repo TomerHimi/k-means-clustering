@@ -6,7 +6,7 @@ An implementation of the K-Means clustering algorithm from scratch using NumPy a
 
 ## Methodology
 
-- Loading audio samples from WAV files using SciPy and initial centroids from an external file.
+- Loading audio samples from WAV files and initial centroids from an external file.
 - Assigning samples to their nearest centroids using Euclidean distance.
 - Updating centroids using the mean of assigned samples, while retaining previous centroids for empty clusters.
 - Repeating cluster assignment and centroid updates until convergence or a maximum of 30 iterations.
