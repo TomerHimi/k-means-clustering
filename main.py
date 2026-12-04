@@ -24,7 +24,7 @@ def train(sample, centroids, new_centroids):
     for i in range(centroids.shape[0]):
         temp_cluster = sample[clusters == i]
         if temp_cluster.shape[0] > 0:
-            new_centroids[i] = round(np.mean(temp_cluster, axis=0))
+            new_centroids[i] = np.round(np.mean(temp_cluster, axis=0))
         else:
             new_centroids[i] = old_centroids[i]
     return np.linalg.norm(new_centroids - old_centroids) == 0
