@@ -15,6 +15,5 @@ An implementation of the K-Means clustering algorithm from scratch using NumPy a
 
 ## Usage
 
-Run from the repository root, providing the WAV file and an initial centroids file: `python main.py data/sample.wav data/centroids/cents1.txt`
-
+Run from the repository root, providing the WAV file and an initial centroids file: `python main.py data/sample.wav data/centroids/cents1.txt`.
 Three centroid initialization files are available in `data/centroids/`. Each run generates `output.txt`; example outputs are provided in `outputs/`.
