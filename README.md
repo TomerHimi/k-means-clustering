@@ -12,3 +12,11 @@ An implementation of the K-Means clustering algorithm from scratch using NumPy a
 - Repeating cluster assignment and centroid updates until convergence or a maximum of 30 iterations.
 - Evaluating different cluster counts (K=2, 4, 8, 16).
 - Saving centroid values at each iteration to track the clustering process.
+
+## Usage
+
+Run `main.py` with an audio WAV file and an initial centroids file:
+
+`python main.py data/sample.wav data/centroids/cents1.txt`
+
+The algorithm writes the centroid values at each iteration to `output.txt`.
