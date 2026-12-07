@@ -1,5 +1,5 @@
-# Developed by Tomer Himi
-# Copyright (c) 2020 Tomer Himi. All rights reserved.
+# Developed by Tomer Himi.
+# Copyright (c) 2020. All rights reserved.
 
 import sys
 import numpy as np
