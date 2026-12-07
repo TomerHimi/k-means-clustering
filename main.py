@@ -1,8 +1,7 @@
-"""
-Created on Tue Nov 10 19:00:26 2020
-@author: Tomer Himi
+#DEVELOPED BY Tomer Himi.
+#UNAUTHORIZED COPY OF THIS WORK IS STRICTLY PROHIBITED.
+#ALL RIGHTS RESERVED.
 
-"""
 import sys
 import numpy as np
 from scipy.io import wavfile
